@@ -24,11 +24,13 @@ Bash script running SQL queries against the `students` PostgreSQL database, buil
    git clone https://github.com/Flogdhooft/Student-Database-Part-2.git
    cd Student-Database-Part-2
    ```
-2. Restore the `students` database from the SQL dump (make sure the freecodecamp role exists in PostgreSQL beforehand):
+
+2. Restore the `students` database from the SQL dump (make sure the `freecodecamp` role exists in PostgreSQL):
 
    ```bash
    psql -U postgres < students.sql
    ```
+
 3. Make `questionnaire.sh` executable and run it:
 
    ```bash
