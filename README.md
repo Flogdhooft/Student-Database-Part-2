@@ -6,7 +6,7 @@ Bash script running SQL queries against the `students` PostgreSQL database, buil
 
 | File | Description |
 | :--- | :--- |
-| `questionnaire.sh` | Bash script executing SQL queries (`SELECT`, `JOIN`, `GROUP BY`, `HAVING`, filtering, and ordering) via `psql`. |
+| `student_info.sh` | Bash script executing SQL queries (`SELECT`, `JOIN`, `GROUP BY`, `HAVING`, filtering, and ordering) via `psql`. |
 | `students.sql` | PostgreSQL dump generated with `pg_dump` containing the schema and data for the `students` database. |
 | `.gitattributes` | Enforces `LF` line endings for `.sh` scripts across platforms. |
 
@@ -31,9 +31,9 @@ Bash script running SQL queries against the `students` PostgreSQL database, buil
    psql -U postgres < students.sql
    ```
 
-3. Make `questionnaire.sh` executable and run it:
+3. Make `student_info.sh` executable and run it:
 
    ```bash
-   chmod +x questionnaire.sh
-   ./questionnaire.sh
+   chmod +x student_info.sh
+   ./student_info.sh
    ```
