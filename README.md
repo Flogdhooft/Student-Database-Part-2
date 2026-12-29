@@ -10,6 +10,24 @@ Bash script running SQL queries against the `students` PostgreSQL database, buil
 | `students.sql` | PostgreSQL dump generated with `pg_dump` containing the schema and data for the `students` database. |
 | `.gitattributes` | Enforces `LF` line endings for `.sh` scripts across platforms. |
 
+## Database Structure Example
+
+```
+students=> \d students
+                                          Table "public.students"
+   Column   |         Type          | Collation | Nullable |                   Default
+------------+-----------------------+-----------+----------+-----------------------------------------------
+ student_id | integer               |           | not null | nextval('students_student_id_seq'::regclass)
+ first_name | character varying(50) |           | not null |
+ last_name  | character varying(50) |           | not null |
+ major_id   | integer               |           |          |
+ gpa        | numeric(2,1)          |           |          |
+Indexes:
+    "students_pkey" PRIMARY KEY, btree (student_id)
+Foreign-key constraints:
+    "students_major_id_fkey" FOREIGN KEY (major_id) REFERENCES majors(major_id)
+```
+
 ## Prerequisites
 
 - **PostgreSQL** (`psql` and `pg_dump`) installed and running.
